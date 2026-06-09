@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>14-Day Leadership Development Program - Presentation</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #0f766e;
+            --dark: #1f2937;
+            --light: #f9fafb;
+            --accent: #dc2626;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #111827;
+            color: var(--dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .presentation-container {
+            width: 90%;
+            max-width: 1100px;
+            height: 80vh;
+            background: var(--light);
+            border-radius: 12px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 40px;
+        }
+
+        .slide {
+            display: none;
+            height: 100%;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .slide.active {
+            display: flex;
+        }
+
+        .slide-header {
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .slide-header h2 {
+            color: var(--primary);
+            font-size: 2.2rem;
+        }
+
+        .slide-header h3 {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .slide-content {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            overflow-y: auto;
+            flex-grow: 1;
+            padding-right: 10px;
+        }
+
+        .slide-content p {
+            margin-bottom: 15px;
+        }
+
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: var(--primary);
+        }
+
+        .highlight-box {
+            background-color: #e0f2fe;
+            border-left: 5px solid var(--primary);
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .case-box {
+            background-color: #f0fdf4;
+            border-left: 5px solid var(--secondary);
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            padding-top: 20px;
+        }
+
+        .btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn:disabled {
+            background-color: #9ca3af;
+            cursor: not-allowed;
+        }
+
+        .slide-number {
+            font-size: 1rem;
+            font-weight: bold;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+
+<div class="presentation-container">
+    
+    <!-- SLIDE 1: TITLE SLIDE -->
+    <div class="slide active" id="slide-1">
+        <div style="text-align: center; margin-top: 10vh;">
+            <h1 style="color: var(--primary); font-size: 3.5rem; margin-bottom: 20px;">Accelerated Leadership Development</h1>
+            <h2 style="color: var(--secondary); font-size: 1.8rem; margin-bottom: 40px;">A 14-Day Intensive Syllabus for BBA & MBA Students</h2>
+            <div style="width: 100px; height: 5px; background: var(--accent); margin: 0 auto 40px auto;"></div>
+            <p style="font-size: 1.2rem; color: #4b5563;">Prepared by: Senior Leadership Development Trainer</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 2: PROGRAM ARCHITECTURE -->
+    <div class="slide" id="slide-2">
+        <div class="slide-header">
+            <h2>Program Architecture</h2>
+            <h3>The 3 Pillars of Progression</h3>
+        </div>
+        <div class="slide-content">
+            <p>This syllabus transitions students systematically through three critical phases of modern leadership:</p>
+            <ul>
+                <li><strong>Week 1 (Days 1-5): Internal & Interpersonal Leadership.</strong> Focusing entirely on understanding oneself, mastering emotional intelligence, and building foundational team dynamics.</li>
+                <li><strong>Week 2 (Days 6-11): Strategic & Systems Leadership.</strong> Shifting focus toward macro business strategies, high-stakes negotiations, ethical decisions, and organizational scaling.</li>
+                <li><strong>Capstones (Days 12-14): Corporate Synthesis & Boardroom Simulation.</strong> Forcing complete application of knowledge under pressure.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 3: DAY 1 -->
+    <div class="slide" id="slide-3">
+        <div class="slide-header">
+            <h2>Day 1: Foundations & Self-Awareness</h2>
+            <h3>Transitioning from Contributor to Leader</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Demystify leadership frameworks and uncover personal operational styles, biases, and character strengths.</p>
+            <div class="highlight-box">
+                <strong>Main Activity: Personality Matrix Profiling</strong><br>
+                Students undergo comprehensive behavioral profiling assessments (DISC/MBTI) followed by structured peer validation workshops to target blind spots.
+            </div>
+            <div class="case-box">
+                <strong>Case Study:</strong> Satya Nadella's Cultural Overhaul at Microsoft. Analysis of shifting an entire enterprise from a toxic "know-it-all" tech culture to an inclusive, high-growth "learn-it-all" growth mindset.
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE 4: DAY 1 DEEP DIVE -->
+    <div class="slide" id="slide-4">
+        <div class="slide-header">
+            <h2>Day 1 Deep Dive: The Leadership Shift</h2>
+            <h3>Theory & Application</h3>
+        </div>
+        <div class="slide-content">
+            <p>Management focuses on process and tracking systems, while leadership focuses strictly on <strong>vision alignment, direction, and inspiration</strong>.</p>
+            <ul>
+                <li><strong>The Danger Zone:</strong> New managers often fall into the trap of micro-management because they rely heavily on their past technical skills rather than developing interpersonal leadership.</li>
+                <li><strong>Key Takeaway:</strong> Your success as a leader is no longer measured by your individual execution, but by your team's collective output and psychological clarity.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 5: DAY 2 -->
+    <div class="slide" id="slide-5">
+        <div class="slide-header">
+            <h2>Day 2: Emotional Intelligence (EQ)</h2>
+            <h3>The Core Currency of Influence</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Deconstruct and apply Daniel Goleman's EQ framework to de-escalate corporate friction and build rapid workplace trust.</p>
+            <div class="highlight-box">
+                <strong>Interactive Role Play: High-Stress Appraisal Simulation</strong><br>
+                Students role-play a performance dispute where a high-performing employee is denied an expected bonus, requiring emotional regulation under active resistance.
+            </div>
+            <ul>
+                <li><strong>Tool Highlight:</strong> The Empathy Map (Say, Think, Do, Feel) for analyzing stakeholder pain points before initiating changes.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 6: DAY 2 DEEP DIVE -->
+    <div class="slide" id="slide-6">
+        <div class="slide-header">
+            <h2>Day 2 Deep Dive: Goleman's Pillars</h2>
+            <h3>Practical EQ Framework</h3>
+        </div>
+        <div class="slide-content">
+            <p>Emotional intelligence is broken down into four distinct competencies during training:</p>
+            <ol>
+                <li><strong>Self-Awareness:</strong> Recognizing your emotional triggers before speaking or acting.</li>
+                <li><strong>Self-Management:</strong> Regulating impulsive responses, especially in high-stress scenarios.</li>
+                <li><strong>Social Awareness:</strong> Practicing deep operational empathy to understand group dynamics and unspoken concerns.</li>
+                <li><strong>Relationship Management:</strong> Using your influence to inspire people, clear up confusion, and handle conflicts smoothly.</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- SLIDE 7: DAY 3 -->
+    <div class="slide" id="slide-7">
+        <div class="slide-header">
+            <h2>Day 3: Advanced Communication</h2>
+            <h3>Executive Presence & Crisis Control</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Structure clear corporate narratives, deliver concise impromptu messages, and master high-stakes executive presence.</p>
+            <div class="highlight-box">
+                <strong>Core Drill: The 2-Minute Venture Capital Pitch</strong><br>
+                Students present a strategic concept to a simulated panel of executives under strict time limits, followed by frame-by-frame video review to analyze body language and tone.
+            </div>
+            <p><strong>Deliverable:</strong> Formulate an emergency press statement following a simulated product recall or severe data breach.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 8: DAY 3 DEEP DIVE -->
+    <div class="slide" id="slide-8">
+        <div class="slide-header">
+            <h2>Day 3 Deep Dive: The Minto Pyramid</h2>
+            <h3>Structured Executive Communication</h3>
+        </div>
+        <div class="slide-content">
+            <p>Executives do not have time for long build-ups. We teach the <strong>Minto Pyramid Principle</strong> for structuring communication:</p>
+            <ul>
+                <li><strong>Top of Pyramid:</strong> State your core recommendation or conclusion immediately.</li>
+                <li><strong>Middle Tier:</strong> Group your supporting arguments logically (e.g., Financial, Operational, Market).</li>
+                <li><strong>Base Tier:</strong> Provide granular data and evidence to support each specific argument.</li>
+            </ul>
+            <p>This approach guarantees that your ideas remain clear and structured, even when you're caught off guard in senior-level meetings.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 9: DAY 4 -->
+    <div class="slide" id="slide-9">
+        <div class="slide-header">
+            <h2>Day 4: Building High-Performance Teams</h2>
+            <h3>Psychological Safety & Collaboration</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Align diverse workforces around a unified mission while intentionally preventing groupthink and operational silos.</p>
+            <div class="highlight-box">
+                <strong>Team-Building Exercise: Desert Survival Simulation</strong><br>
+                Teams rank survival gear individually, then collaboratively. Success is measured by how much the team's combined score beats individual scores.
+            </div>
+            <p><strong>Debrief:</strong> Analyze instances where team members withheld valuable insights just to avoid healthy conflict.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 10: DAY 4 DEEP DIVE -->
+    <div class="slide" id="slide-10">
+        <div class="slide-header">
+            <h2>Day 4 Deep Dive: Tuckman's Model</h2>
+            <h3>The Realities of Group Dynamics</h3>
+        </div>
+        <div class="slide-content">
+            <p>Teams do not start performing well automatically. They progress through fixed operational phases:</p>
+            <ul>
+                <li><strong>Forming:</strong> High politeness, low clear direction.</li>
+                <li><strong>Storming:</strong> Clashing work styles, friction over goals. *This is where weak leadership fails.*</li>
+                <li><strong>Norming:</strong> Establishing shared rules, mutual acceptance, and routines.</li>
+                <li><strong>Performing:</strong> Autonomous operations, high trust, and fluid execution.</li>
+            </ul>
+            <p>Leaders learn specific interventions required to move teams quickly through the storming phase into performance.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 11: DAY 5 -->
+    <div class="slide" id="slide-11">
+        <div class="slide-header">
+            <h2>Day 5: Delegation & Accountability</h2>
+            <h3>Empowerment without Loss of Control</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Master objective delegation frameworks and provide actionable, growth-oriented feedback loops.</p>
+            <div class="highlight-box">
+                <strong>Role Play Matrix: Radical Candor Confrontation</strong><br>
+                Students role-play giving direct performance feedback to a long-time peer who is missed critical project timelines, balancing personal empathy with firm corporate standards.
+            </div>
+            <p><strong>Operational Tool:</strong> Practical mapping of corporate responsibilities using the RACI framework.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 12: DAY 5 DEEP DIVE -->
+    <div class="slide" id="slide-12">
+        <div class="slide-header">
+            <h2>Day 5 Deep Dive: The RACI Framework</h2>
+            <h3>Eliminating Role Confusion</h3>
+        </div>
+        <div class="slide-content">
+            <p>To scale an operation, you must clarify every role on a team using a <strong>RACI Matrix</strong>:</p>
+            <ul>
+                <li><strong>Responsible (R):</strong> The specific individuals who do the actual day-to-day work to finish the task.</li>
+                <li><strong>Accountable (A):</strong> The single person with final approval power who signs off on the results. *(Only one person per task).*</li>
+                <li><strong>Consulted (C):</strong> Subject matter experts who give valuable input before the task is finalized.</li>
+                <li><strong>Informed (I):</strong> Stakeholders kept updated on progress, but not directly involved in decisions.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 13: MID-WAY MARATHON -->
+    <div class="slide" id="slide-13">
+        <div class="slide-header">
+            <h2>Mid-Way Program Reflection</h2>
+            <h3>Consolidating Personal Leadership Capabilities</h3>
+        </div>
+        <div class="slide-content">
+            <p>We have reached the end of the first week. At this point, students have built a strong personal baseline:</p>
+            <div class="highlight-box">
+                <strong>Milestone Assessment:</strong><br>
+                1. Clearly identify personal leadership blind spots.<br>
+                2. Demonstrate structured communication under active stress.<br>
+                3. Apply objective delegation metrics to team settings.
+            </div>
+            <p><em>Next Week:</em> We shift from individual and team leadership skills to <strong>macro organizational strategy, competitive landscapes, and systemic change.</strong></p>
+        </div>
+    </div>
+
+    <!-- SLIDE 14: DAY 6 -->
+    <div class="slide" id="slide-14">
+        <div class="slide-header">
+            <h2>Day 6: Strategic Thinking</h2>
+            <h3>Macro-Environments & Competitor Mapping</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Transition from day-to-day operations to long-term visionary thinking using structured strategic analysis tools.</p>
+            <div class="case-box">
+                <strong>Case Study Matrix: The Demise of BlackBerry</strong><br>
+                An in-depth look at how ignoring shifting consumer expectations and over-relying on enterprise security hardware can quickly wipe out market dominance.
+            </div>
+            <p><strong>Exercise: Blue Ocean Strategy Identification</strong><br>Students take a struggling, commoditized local business model and redesign its offerings to capture untapped, zero-competition market space.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 15: DAY 6 DEEP DIVE -->
+    <div class="slide" id="slide-15">
+        <div class="slide-header">
+            <h2>Day 6 Deep Dive: Strategic Frameworks</h2>
+            <h3>The Executive Toolkit</h3>
+        </div>
+        <div class="slide-content">
+            <p>To lead an organization, decisions must be backed by rigorous analytical models:</p>
+            <ul>
+                <li><strong>PESTEL:</strong> Identifying massive external shifts (Political, Economic, Social, Technological, Environmental, Legal).</li>
+                <li><strong>Porter's Five Forces:</strong> Evaluating the underlying profit potential of an industry by analyzing threat of new entrants, buyer power, supplier power, substitution risks, and internal rivalry.</li>
+                <li><strong>Blue Ocean Strategy:</strong> Intentionally breaking the traditional trade-off between low cost and high differentiation to create an entirely new market space.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 16: DAY 7 -->
+    <div class="slide" id="slide-16">
+        <div class="slide-header">
+            <h2>Day 7: Data-Driven & Ethical Choice</h2>
+            <h3>Navigating Modern Boardroom Dilemmas</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Learn to balance conflicting stakeholder priorities while systematically removing cognitive and data biases from your decisions.</p>
+            <div class="highlight-box">
+                <strong>Boardroom Simulation: The Sustainability vs. Dividend Paradox</strong><br>
+                Students act as corporate directors deciding whether to shut down a highly profitable manufacturing facility that complies with local laws but causes long-term environmental damage.
+            </div>
+            <p><strong>Key Focus Area:</strong> Identifying confirmation bias, sunk cost fallacies, and group pressure in corporate decision-making.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 17: DAY 7 DEEP DIVE -->
+    <div class="slide" id="slide-17">
+        <div class="slide-header">
+            <h2>Day 7 Deep Dive: Cognitive Biases</h2>
+            <h3>Protecting Strategic Choices</h3>
+        </div>
+        <div class="slide-content">
+            <p>Even the most experienced leaders fall into predictable mental traps. We focus on neutralizing three big ones:</p>
+            <ul>
+                <li><strong>Sunk Cost Fallacy:</strong> Pouring more capital into a failing project just because you've already invested heavily in it.</li>
+                <li><strong>Confirmation Bias:</strong> Only looking at data that proves your original strategy right, while ignoring early warning signs of failure.</li>
+                <li><strong>Groupthink:</strong> When a leadership team values harmony so much that they silence dissenting voices, leading to poor choices.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 18: DAY 8 -->
+    <div class="slide" id="slide-18">
+        <div class="slide-header">
+            <h2>Day 8: Conflict & Negotiation</h2>
+            <h3>Achieving Win-Win Agreements</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Resolve high-stakes friction between departments and negotiate agreements that protect corporate alliances.</p>
+            <div class="highlight-box">
+                <strong>Simulation: Multi-Party Supply Chain Dispute</strong><br>
+                A high-pressure role play involving Union Leaders, Corporate Management, and International Suppliers fighting over wages, delivery timelines, and penalties during an active supply chain crunch.
+            </div>
+            <p><strong>Core Concept:</strong> Distinguishing between a party's public <em>positions</em> and their true, hidden <em>interests</em>.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 19: DAY 8 DEEP DIVE -->
+    <div class="slide" id="slide-19">
+        <div class="slide-header">
+            <h2>Day 8 Deep Dive: The TKI Framework</h2>
+            <h3>The 5 Modes of Conflict Resolution</h3>
+        </div>
+        <div class="slide-content">
+            <p>Based on the Thomas-Kilmann Conflict Mode Instrument, leaders learn when to deploy different conflict resolution styles:</p>
+            <table style="width:100%; border-collapse: collapse; margin-top:15px; font-size:0.95rem;">
+                <tr style="background:#e5e7eb; border-bottom:2px solid var(--primary);">
+                    <th style="padding:10px; text-align:left;">Style</th>
+                    <th style="padding:10px; text-align:left;">When to Deploy It</th>
+                </tr>
+                <tr style="border-bottom:1px solid #e5e7eb;">
+                    <td style="padding:10px;"><strong>Competing</strong></td>
+                    <td style="padding:10px;">When fast, decisive action is vital (e.g., emergencies).</td>
+                </tr>
+                <tr style="border-bottom:1px solid #e5e7eb;">
+                    <td style="padding:10px;"><strong>Collaborating</strong></td>
+                    <td style="padding:10px;">When both sets of concerns are too important to compromise.</td>
+                </tr>
+                <tr style="border-bottom:1px solid #e5e7eb;">
+                    <td style="padding:10px;"><strong>Compromising</strong></td>
+                    <td style="padding:10px;">To achieve quick, temporary settlements on complex issues.</td>
+                </tr>
+                <tr style="border-bottom:1px solid #e5e7eb;">
+                    <td style="padding:10px;"><strong>Avoiding</strong></td>
+                    <td style="padding:10px;">When an issue is trivial or more pressing dangers exist.</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- SLIDE 20: DAY 9 -->
+    <div class="slide" id="slide-20">
+        <div class="slide-header">
+            <h2>Day 9: Leading Through Change</h2>
+            <h3>Managing Transition Resistance</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Design comprehensive transformation plans that overcome cultural pushback during major corporate restructuring.</p>
+            <div class="highlight-box">
+                <strong>Simulation Exercise: AI-Driven Operational Restructuring</strong><br>
+                Students build an executive strategy to deploy comprehensive workflow automation across a legacy firm with a highly unionized, tech-resistant workforce.
+            </div>
+            <p><strong>Framework Focus:</strong> Implementing Kotter’s 8-Step Change Model to create long-term organizational adoption.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 21: DAY 9 DEEP DIVE -->
+    <div class="slide" id="slide-21">
+        <div class="slide-header">
+            <h2>Day 9 Deep Dive: Kotter's 8 Steps</h2>
+            <h3>The Roadmap for Strategic Evolution</h3>
+        </div>
+        <div class="slide-content">
+            <p>Successful corporate change requires following a structured progression:</p>
+            <ol style="font-size: 1rem;">
+                <li><strong>Create Urgency:</strong> Give your people a compelling market reason why change is needed immediately.</li>
+                <li><strong>Form a Powerful Coalition:</strong> Bring together key influencers from across departments.</li>
+                <li><strong>Create a Strategic Vision:</strong> Clarify exactly how the future will look better than the past.</li>
+                <li><strong>Communicate the Vision:</strong> Keep sharing the message consistently to win hearts and minds.</li>
+                <li><strong>Remove Obstacles:</strong> Change structures or systems that block your new vision.</li>
+                <li><strong>Generate Short-Term Wins:</strong> Create clear, early victories to build momentum.</li>
+                <li><strong>Consolidate Gains:</strong> Use early wins to push through deeper, more complex changes.</li>
+                <li><strong>Anchor Changes in Corporate Culture:</strong> Tie new behaviors directly to organizational success.</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- SLIDE 22: DAY 10 -->
+    <div class="slide" id="slide-22">
+        <div class="slide-header">
+            <h2>Day 10: Innovation & Intrapreneurship</h2>
+            <h3>Design Thinking & Psychological Safety</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Build agile environments where teams can safely experiment, prototype, and scale new ideas without bureaucratic slowdowns.</p>
+            <div class="highlight-box">
+                <strong>Workshop: Redesigning the Modern Office</strong><br>
+                Students interview users, map pain points, challenge assumptions, and pitch prototype solutions using rapid design thinking methods.
+            </div>
+            <p><strong>Core Concept:</strong> Balancing corporate accountability with room for smart, well-calculated risks.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 23: DAY 10 DEEP DIVE -->
+    <div class="slide" id="slide-23">
+        <div class="slide-header">
+            <h2>Day 10 Deep Dive: Design Thinking</h2>
+            <h3>The Human-Centered Innovation Loop</h3>
+        </div>
+        <div class="slide-content">
+            <p>Innovation isn't random guesswork; it's a structured, human-centered methodology:</p>
+            <ul>
+                <li><strong>Empathize:</strong> Research and observe your users' genuine frustrations and daily experiences.</li>
+                <li><strong>Define:</strong> Clearly state the core customer problem you need to solve.</li>
+                <li><strong>Ideate:</strong> Brainstorm a wide range of creative solutions without judging or filtering ideas early.</li>
+                <li><strong>Prototype:</strong> Build simple, low-cost versions of your features to test feasibility.</li>
+                <li><strong>Test:</strong> Put your prototypes in front of real users to gather feedback and iterate.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 24: DAY 11 -->
+    <div class="slide" id="slide-24">
+        <div class="slide-header">
+            <h2>Day 11: Sustainable Leadership</h2>
+            <h3>Preventing Burnout & Building Long-Term Focus</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Protect team energy levels and maintain peak performance during multi-year growth periods.</p>
+            <div class="highlight-box">
+                <strong>Activity: The Personal Energy Audit</strong><br>
+                Students evaluate their work routines against physical, emotional, and mental boundaries to build a sustainable personal leadership plan.
+            </div>
+            <div class="case-box">
+                <strong>Case Analysis:</strong> Executive burnout trends in hyper-growth industries. We look at how high executive turnover damages corporate performance and stability.
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE 25: DAY 11 DEEP DIVE -->
+    <div class="slide" id="slide-25">
+        <div class="slide-header">
+            <h2>Day 11 Deep Dive: Energy Management</h2>
+            <h3>The Corporate Athlete Concept</h3>
+        </div>
+        <div class="slide-content">
+            <p>Great leadership is a marathon, not a sprint. We train students to manage their energy across four key areas:</p>
+            <ul>
+                <li><strong>Physical:</strong> Optimizing sleep, rest, and recovery cycles to maintain sharp focus.</li>
+                <li><strong>Emotional:</strong> Creating positive, high-trust team environments to cut down on toxic office politics.</li>
+                <li><strong>Mental:</strong> Practicing time-boxing to deep-dive into complex work without constant distractions.</li>
+                <li><strong>Spiritual:</strong> Connecting daily work directly to a meaningful corporate purpose.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 26: DAY 12 -->
+    <div class="slide" id="slide-26">
+        <div class="slide-header">
+            <h2>Day 12: Project Kick-off</h2>
+            <h3>The Executive Boardroom Challenge</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Put every skill learned so far to the test by taking charge of a major corporate turnaround scenario.</p>
+            <div class="highlight-box">
+                <strong>The Scenario Assignment:</strong><br>
+                Teams take over a legacy consumer goods company hit hard by tech disruptions, high turnover, and dropping profits. They must deliver a complete cultural, financial, and operational fix.
+            </div>
+            <p><strong>Required Deliverables:</strong> A 3-year strategic plan, revised operational workflows, an EQ-driven cultural change map, and a full risk mitigation plan.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 27: DAY 13 -->
+    <div class="slide" id="slide-27">
+        <div class="slide-header">
+            <h2>Day 13: Project Incubation</h2>
+            <h3>Adapting to Sudden Market Disruption</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Practice dynamic problem-solving and keep your team aligned when market conditions shift unexpectedly.</p>
+            <div class="highlight-box">
+                <strong>The Mid-Day Disruptor Shock:</strong><br>
+                At midday, the trainer drops a surprise market event: *A major competitor cuts prices by 30%, and a whistleblower leaks a manufacturing flaw.*
+            </div>
+            <p><strong>Strategic Pivot:</strong> Teams must tear up their old assumptions, re-evaluate their financial options, and adjust their presentation strategy under tight time pressure.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 28: DAY 14 -->
+    <div class="slide" id="slide-28">
+        <div class="slide-header">
+            <h2>Day 14: Final Presentations</h2>
+            <h3>The Boardroom Defense</h3>
+        </div>
+        <div class="slide-content">
+            <p><strong>Learning Objective:</strong> Defend complex strategic choices in front of tough executive scrutiny and show complete alignment as a leadership team.</p>
+            <div class="highlight-box">
+                <strong>The Evaluation Pitch:</strong><br>
+                Each team gets 15 minutes to pitch their turnaround strategy to a panel of outside industry experts acting as the Board of Directors, followed by 15 minutes of direct Q&A.
+            </div>
+            <p><strong>Grading Standards:</strong> Strategic depth, command under pressure, financial realism, clear alignment, and crisp communication.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 29: KEY TAKEAWAYS -->
+    <div class="slide" id="slide-29">
+        <div class="slide-header">
+            <h2>Core Takeaways for Future Executives</h2>
+            <h3>BBA/MBA Leadership Readiness</h3>
+        </div>
+        <div class="slide-content">
+            <p>As you step into the corporate arena, remember these fundamental rules:</p>
+            <ul>
+                <li><strong>Self-awareness is your anchor.</strong> Your ability to spot your own behavioral gaps dictates how high you can climb in management.</li>
+                <li><strong>Strategy must be paired with operational empathy.</strong> Brilliant plans fail completely if your culture rejects them.</li>
+                <li><strong>True leaders are built for resilience.</strong> The ultimate test isn't preventing problems, but guiding teams cleanly through chaotic changes.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 30: CONCLUSION -->
+    <div class="slide" id="slide-30">
+        <div style="text-align: center; margin: auto 0; padding-top: 15vh;">
+            <h1 style="color: var(--primary); font-size: 3rem; margin-bottom: 20px;">Program Completed</h1>
+            <h2 style="color: var(--secondary); font-size: 1.8rem; margin-bottom: 30px;">The Journey to Executive Excellence Begins Now</h2>
+            <div style="width: 80px; height: 4px; background: var(--accent); margin: 0 auto 30px auto;"></div>
+            <p style="font-size: 1.2rem; color: #4b5563; font-style: italic;">"Leadership is not a title. It is a daily practice of influence, clarity, and accountability."</p>
+        </div>
+    </div>
+
+    <!-- PRESENTATION FOOTER & NAVIGATION CONTROLS -->
+    <div class="controls">
+        <button class="btn" id="prev-btn" onclick="changeSlide(-1)" disabled>Previous</button>
+        <span class="slide-number" id="slide-num">Slide 1 / 30</span>
+        <button class="btn" id="next-btn" onclick="changeSlide(1)">Next</button>
+    </div>
+
+</div>
+
+<script>
+    let currentSlide = 1;
+    const totalSlides = 30;
+
+    function changeSlide(direction) {
+        // Hide current slide
+        document.getElementById(`slide-${currentSlide}`).classList.remove('active');
+        
+        // Update slide index
+        currentSlide += direction;
+        
+        // Keep index in boundaries
+        if (currentSlide < 1) currentSlide = 1;
+        if (currentSlide > totalSlides) currentSlide = totalSlides;
+        
+        // Show new slide
+        document.getElementById(`slide-${currentSlide}`).classList.add('active');
+        
+        // Update UI displays
+        document.getElementById('slide-num').innerText = `Slide ${currentSlide} / ${totalSlides}`;
+        
+        // Handle button states
+        document.getElementById('prev-btn').disabled = (currentSlide === 1);
+        document.getElementById('next-btn').disabled = (currentSlide === totalSlides);
+    }
+
+    // Add keyboard arrow key navigation
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'ArrowRight' && currentSlide < totalSlides) {
+            changeSlide(1);
+        } else if (event.key === 'ArrowLeft' && currentSlide > 1) {
+            changeSlide(-1);
+        }
+    });
+</script>
+
+</body>
+</html>
